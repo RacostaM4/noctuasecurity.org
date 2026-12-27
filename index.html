@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none';" />
+  <meta name="referrer" content="no-referrer" />
+  <title data-es="Noctua Security — Dossier Técnico del Ecosistema de Privacidad" data-en="Noctua Security — Privacy Ecosystem Technical Dossier">Noctua Security — Dossier Técnico del Ecosistema de Privacidad</title>
+  <meta name="description" content="Noctua Security desarrolla un ecosistema de aplicaciones móviles diseñadas para brindar máxima seguridad y privacidad verificable en Android y futuramente en iOS. Cero telemetría." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 108 108" fill="none">
+            <path d="M54 20L78 28V52C78 67.5 67.4 80.5 54 87C40.6 80.5 30 67.5 30 52V28L54 20Z" fill="#0F141A" stroke="#10B981" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M36 37L48 43L54 39.5L60 43L72 37" stroke="#F3F6F9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="44.5" cy="50" r="5" stroke="#34D399" stroke-width="3"/>
+            <circle cx="63.5" cy="50" r="5" stroke="#34D399" stroke-width="3"/>
+            <path d="M54 54.5L50.4 59.5L54 64.5L57.6 59.5Z" fill="#F3F6F9"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">NOCTUA SECURITY</span>
+          <span class="brand-sub">PRIVACY // ANDROID → iOS</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#arquitectura" data-es="[01] Arquitectura" data-en="[01] Architecture">[01] Arquitectura</a>
+        <a href="#ecosistema" data-es="[02] Apps" data-en="[02] Apps">[02] Apps</a>
+        <a href="#mision" data-es="[03] Misión" data-en="[03] Mission">[03] Misión</a>
+        <a href="#roadmap" data-es="[04] Roadmap" data-en="[04] Roadmap">[04] Roadmap</a>
+        <a href="privacy.html" data-es="[05] Privacidad" data-en="[05] Privacy">[05] Privacidad</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div class="lang-switch" role="group" data-es-aria="Seleccionar idioma" data-en-aria="Select language" aria-label="Seleccionar idioma">
+          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="nav-github" href="https://github.com/RacostaM4" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- COVER / HERO -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="dossier-meta-bar">
+          <span class="meta-live">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-es="DOC // NS-2026 · ECOSISTEMA ACTIVO" data-en="DOC // NS-2026 · ACTIVE ECOSYSTEM">DOC // NS-2026 · ECOSISTEMA ACTIVO</span>
+          </span>
+          <span data-es="ORIGEN: MÉXICO · ESTÁNDAR LFPDPPP" data-en="ORIGIN: MEXICO · LFPDPPP STANDARD">ORIGEN: MÉXICO · ESTÁNDAR LFPDPPP</span>
+          <span data-es="PLATAFORMAS: ANDROID (API 26–36) → FUTURO iOS" data-en="PLATFORMS: ANDROID (API 26–36) → FUTURE iOS">PLATAFORMAS: ANDROID (API 26–36) → FUTURO iOS</span>
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <div class="hero-kicker" data-es="Ciberseguridad práctica · Privacidad verificable" data-en="Practical cybersecurity · Verifiable privacy">Ciberseguridad práctica · Privacidad verificable</div>
+            <h1 data-es="Privacidad móvil que se comprueba en el código, no en promesas." data-en="Mobile privacy proven in code, not in promises.">Privacidad móvil que se comprueba en el código, no en promesas.</h1>
+            <p class="hero-lead" data-es="Noctua Security es un ecosistema independiente de aplicaciones móviles diseñado para ofrecer la máxima seguridad y privacidad posible en Android hoy —y próximamente en iOS—, priorizando procesamiento 100% local, cifrado moderno y cero monetización de datos." data-en="Noctua Security is an independent mobile app ecosystem engineered for maximum practical security and privacy on Android today —and iOS next—, prioritizing 100% on-device processing, modern encryption, and zero data monetization.">
+              Noctua Security es un ecosistema independiente de aplicaciones móviles diseñado para ofrecer la máxima seguridad y privacidad posible en Android hoy —y próximamente en iOS—, priorizando procesamiento 100% local, cifrado moderno y cero monetización de datos.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#roadmap" data-es="VER ROADMAP POR NIVELES →" data-en="VIEW TIERED ROADMAP →">VER ROADMAP POR NIVELES →</a>
+              <a class="btn" href="#ecosistema" data-es="EXPLORAR LAS 9 APPS" data-en="EXPLORE ALL 9 APPS">EXPLORAR LAS 9 APPS</a>
+            </div>
+          </div>
+
+          <aside class="dossier-frame spec-sheet" aria-label="Especificaciones de verificación">
+            <div>
+              <div class="spec-head">
+                <span data-es="FICHA DE VERIFICACIÓN" data-en="VERIFICATION SPEC">FICHA DE VERIFICACIÓN</span>
+                <span class="spec-tag" data-es="AUDITADO" data-en="VERIFIED">AUDITADO</span>
+              </div>
+              <div class="spec-rows">
+                <div class="spec-row">
+                  <span class="spec-key" data-es="APPS_COMPILADAS" data-en="BUILT_APPS">APPS_COMPILADAS</span>
+                  <span class="spec-val ok" data-es="4 / 9 (Nivel 1)" data-en="4 / 9 (Tier 1)">4 / 9 (Nivel 1)</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key" data-es="PERMISO_INTERNET" data-en="INTERNET_PERM">PERMISO_INTERNET</span>
+                  <span class="spec-val ok" data-es="0 en suite offline" data-en="0 in offline suite">0 en suite offline</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key" data-es="TELEMETRÍA_Y_ADS" data-en="TELEMETRY_ADS">TELEMETRÍA_Y_ADS</span>
+                  <span class="spec-val ok" data-es="0 · Ninguno" data-en="0 · None">0 · Ninguno</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key" data-es="CIFRADO_LOCAL" data-en="LOCAL_CRYPTO">CIFRADO_LOCAL</span>
+                  <span class="spec-val">AES-256-GCM</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key" data-es="DERIVACIÓN_BACKUP" data-en="BACKUP_KDF">DERIVACIÓN_BACKUP</span>
+                  <span class="spec-val">PBKDF2 · 310k</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key" data-es="RESPALDO_NUBE_OS" data-en="OS_CLOUD_BACKUP">RESPALDO_NUBE_OS</span>
+                  <span class="spec-val">allowBackup=false</span>
+                </div>
+              </div>
+            </div>
+            <div class="spec-foot" data-es="Esta página web tampoco usa cookies, analítica ni fuentes de terceros." data-en="This website also uses zero cookies, zero analytics, and zero third-party fonts.">
+              Esta página web tampoco usa cookies, analítica ni fuentes de terceros.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- [01] ARCHITECTURE -->
+    <section id="arquitectura" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">01 //</div>
+          <div>
+            <h2 class="section-title" data-es="Qué es Noctua Security y cómo se verifica" data-en="What Noctua Security is and how it is verified">Qué es Noctua Security y cómo se verifica</h2>
+            <p class="section-desc" data-es="No construimos apps aisladas ni dependemos de servidores innecesarios. Cada aplicación del ecosistema nace sobre el mismo núcleo compartido y auditable: noctua-core." data-en="We don't build isolated apps or rely on unnecessary servers. Every app in the ecosystem is built on the same shared, auditable foundation: noctua-core.">
+              No construimos apps aisladas ni dependemos de servidores innecesarios. Cada aplicación del ecosistema nace sobre el mismo núcleo compartido y auditable: noctua-core.
+            </p>
+          </div>
+        </div>
+
+        <div class="arch-grid">
+          <article class="dossier-card">
+            <span class="card-label" data-es="PRINCIPIO FUNDAMENTAL" data-en="CORE PRINCIPLE">PRINCIPIO FUNDAMENTAL</span>
+            <h3 data-es="Aislamiento real impuesto por el sistema operativo" data-en="Real isolation enforced by the operating system">Aislamiento real impuesto por el sistema operativo</h3>
+            <p data-es="Cuando una aplicación de nuestra suite offline omite el permiso android.permission.INTERNET en su manifiesto, ni siquiera una falla interna puede transmitir información fuera de tu teléfono. Android bloquea la red a nivel kernel." data-en="When an app in our offline suite omits android.permission.INTERNET from its manifest, not even an internal bug can send data off your phone. Android enforces the network block at the kernel level.">
+              Cuando una aplicación de nuestra suite offline omite el permiso android.permission.INTERNET en su manifiesto, ni siquiera una falla interna puede transmitir información fuera de tu teléfono. Android bloquea la red a nivel kernel.
+            </p>
+          </article>
+
+          <article class="dossier-card">
+            <span class="card-label" data-es="PROGRESIÓN CON RIGOR" data-en="DISCIPLINED ROLLOUT">PROGRESIÓN CON RIGOR</span>
+            <h3 data-es="Primero dominamos el dispositivo; después la red" data-en="First we secure the device; then the network">Primero dominamos el dispositivo; después la red</h3>
+            <p data-es="Las apps con acceso a Internet (llamadas, mensajería y VPN) implican riesgos y responsabilidades mucho mayores. Por eso desarrollamos primero las 6 herramientas 100% locales antes de desplegar infraestructura de servidores auditada." data-en="Networked apps (calls, messaging, and VPN) carry far higher threat models and operational complexity. That is why we complete the 6 fully local tools before deploying audited server infrastructure.">
+              Las apps con acceso a Internet (llamadas, mensajería y VPN) implican riesgos y responsabilidades mucho mayores. Por eso desarrollamos primero las 6 herramientas 100% locales antes de desplegar infraestructura de servidores auditada.
+            </p>
+          </article>
+        </div>
+
+        <div class="module-strip">
+          <div class="module-cell">
+            <div class="module-name">core-design</div>
+            <p data-es="Sistema de diseño nativo con 3 personalidades (Clásica, Manga, Táctico), 4 temas WCAG AA, háptica calibrada, tutorial interactivo Spotlight, pantalla estándar Acerca de/Soporte y 9 animaciones de marca." data-en="Native design system featuring 3 visual personalities (Classic, Manga, Tactical), 4 WCAG AA themes, tuned haptics, Spotlight walkthrough engine, standardized About/Support screen, and 9 brand morph animations.">
+              Sistema de diseño nativo con 3 personalidades (Clásica, Manga, Táctico), 4 temas WCAG AA, háptica calibrada, tutorial interactivo Spotlight, pantalla estándar Acerca de/Soporte y 9 animaciones de marca.
+            </p>
+          </div>
+          <div class="module-cell">
+            <div class="module-name">core-crypto</div>
+            <p data-es="Cifrado autenticado AES-256-GCM con IV aleatorio único de 12 bytes y AAD, llaves en Android Keystore, respaldos portables PBKDF2-HMAC-SHA256 (310,000 iteraciones) y limpieza de memoria con CryptoWipe." data-en="Authenticated AES-256-GCM encryption with unique 12-byte random IVs and AAD, Android Keystore key wrapping, portable PBKDF2-HMAC-SHA256 (310,000 iterations) backups, and CryptoWipe memory clearing.">
+              Cifrado autenticado AES-256-GCM con IV aleatorio único de 12 bytes y AAD, llaves en Android Keystore, respaldos portables PBKDF2-HMAC-SHA256 (310,000 iteraciones) y limpieza de memoria con CryptoWipe.
+            </p>
+          </div>
+          <div class="module-cell">
+            <div class="module-name">core-security</div>
+            <p data-es="Protección anti-capturas FLAG_SECURE con conteo de referencias, bloqueo automático por inactividad fail-closed ante manipulación de reloj y autenticación biométrica/PIN nativa (API 26–36)." data-en="Reference-counted FLAG_SECURE screenshot blocking, fail-closed inactivity auto-lock resilient to clock skew, and native biometric/device credential prompts (API 26–36).">
+              Protección anti-capturas FLAG_SECURE con conteo de referencias, bloqueo automático por inactividad fail-closed ante manipulación de reloj y autenticación biométrica/PIN nativa (API 26–36).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [02] APP ECOSYSTEM -->
+    <section id="ecosistema" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">02 //</div>
+          <div>
+            <h2 class="section-title" data-es="Catálogo del ecosistema (9 apps)" data-en="Ecosystem catalog (9 apps)">Catálogo del ecosistema (9 apps)</h2>
+            <p class="section-desc" data-es="Cuatro aplicaciones ya compiladas y verificadas en Android, dos herramientas locales en planificación inmediata y tres productos avanzados de red cifrada en fase de diseño." data-en="Four applications already built and verified on Android, two local utilities up next, and three advanced encrypted-network products in design.">
+              Cuatro aplicaciones ya compiladas y verificadas en Android, dos herramientas locales en planificación inmediata y tres productos avanzados de red cifrada en fase de diseño.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" data-es-aria="Filtrar aplicaciones" data-en-aria="Filter applications" aria-label="Filtrar aplicaciones">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-es="Todas (9)" data-en="All (9)">Todas (9)</button>
+          <button type="button" class="filter-btn" data-filter="active" aria-pressed="false" data-es="Activas / Beta (4)" data-en="Active / Beta (4)">Activas / Beta (4)</button>
+          <button type="button" class="filter-btn" data-filter="next-offline" aria-pressed="false" data-es="Próximas Offline (2)" data-en="Upcoming Offline (2)">Próximas Offline (2)</button>
+          <button type="button" class="filter-btn" data-filter="network" aria-pressed="false" data-es="Futuras Red / E2EE (3)" data-en="Future Net / E2EE (3)">Futuras Red / E2EE (3)</button>
+        </div>
+
+        <div class="apps-grid">
+          <!-- 1. Centinela -->
+          <article class="app-card status-active" data-group="active">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l7 2.8V11c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V5.8L12 3z"/><circle cx="12" cy="11" r="2.3" stroke="#F3F6F9"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Centinela</h3>
+                  <div class="app-role" data-es="Auditoría y educación" data-en="Audit &amp; education">Auditoría y educación</div>
+                </div>
+              </div>
+              <span class="badge badge-emerald" data-es="BETA v0.3.2" data-en="BETA v0.3.2">BETA v0.3.2</span>
+            </div>
+            <p class="app-desc" data-es="19 controles técnicos reales sobre el sistema Android, 5 rangos evolutivos, limpiador EXIF, generador de claves y 13 videoguías 100% offline." data-en="19 real Android OS security checks, 5 progression ranks, local EXIF cleaner, password generator, and 13 offline video guides.">
+              19 controles técnicos reales sobre el sistema Android, 5 rangos evolutivos, limpiador EXIF, generador de claves y 13 videoguías 100% offline.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.centinela</strong></span>
+              <span data-es="RED: 0 permiso INTERNET · Nivel 1" data-en="NET: 0 INTERNET perm · Tier 1">RED: 0 permiso INTERNET · Nivel 1</span>
+            </div>
+            <div class="app-links">
+              <a href="https://github.com/RacostaM4/Centinela" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://racostam4.github.io/Centinela/privacy.html" target="_blank" rel="noopener noreferrer" data-es="Privacidad ↗" data-en="Privacy ↗">Privacidad ↗</a>
+            </div>
+          </article>
+
+          <!-- 2. Pluma -->
+          <article class="app-card status-active" data-group="active">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-6 0-11 4-13 10l-3 6 6-3c6-2 10-7 10-13z"/><path d="M9 15l6-6" stroke="#F3F6F9"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Pluma</h3>
+                  <div class="app-role" data-es="Notas multimedia cifradas" data-en="Encrypted multimedia notes">Notas multimedia cifradas</div>
+                </div>
+              </div>
+              <span class="badge badge-emerald" data-es="ALFA v0.1.1" data-en="ALPHA v0.1.1">ALFA v0.1.1</span>
+            </div>
+            <p class="app-desc" data-es="Texto, categorías, listas, imágenes sin EXIF y notas de voz cifradas con AES-256-GCM. Incluye Modo Discreto y Anti-Miradas Camera2 offline." data-en="Text, categories, checklists, EXIF-stripped images, and voice memos encrypted with AES-256-GCM. Includes Discreet Mode and offline Camera2 Anti-Peeping.">
+              Texto, categorías, listas, imágenes sin EXIF y notas de voz cifradas con AES-256-GCM. Incluye Modo Discreto y Anti-Miradas Camera2 offline.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.notas</strong></span>
+              <span data-es="RED: 0 permiso INTERNET · Nivel 1" data-en="NET: 0 INTERNET perm · Tier 1">RED: 0 permiso INTERNET · Nivel 1</span>
+            </div>
+            <div class="app-links">
+              <a href="https://github.com/RacostaM4/Pluma" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://racostam4.github.io/Pluma/privacy.html" target="_blank" rel="noopener noreferrer" data-es="Privacidad ↗" data-en="Privacy ↗">Privacidad ↗</a>
+            </div>
+          </article>
+
+          <!-- 3. Vigilia -->
+          <article class="app-card status-active" data-group="active">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 3v4M16 3v4" stroke="#F3F6F9"/><circle cx="15" cy="15" r="1.4" fill="#10B981" stroke="none"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Vigilia</h3>
+                  <div class="app-role" data-es="Calendario privado" data-en="Private calendar">Calendario privado</div>
+                </div>
+              </div>
+              <span class="badge badge-emerald" data-es="MVP v0.1.0" data-en="MVP v0.1.0">MVP v0.1.0</span>
+            </div>
+            <p class="app-desc" data-es="Vistas Mensual y Agenda pensadas para el pulgar, alertas locales exactas, exportación .ics y respaldos cifrados .noctuacal sin cuentas externas." data-en="Thumb-zone Monthly and Agenda views, exact local reminders, RFC 5545 .ics export, and encrypted .noctuacal backups without external accounts.">
+              Vistas Mensual y Agenda pensadas para el pulgar, alertas locales exactas, exportación .ics y respaldos cifrados .noctuacal sin cuentas externas.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.calendario</strong></span>
+              <span data-es="RED: 0 permiso INTERNET · Nivel 1" data-en="NET: 0 INTERNET perm · Tier 1">RED: 0 permiso INTERNET · Nivel 1</span>
+            </div>
+            <div class="app-links">
+              <a href="https://github.com/RacostaM4/Vigilia" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://racostam4.github.io/Vigilia/privacy.html" target="_blank" rel="noopener noreferrer" data-es="Privacidad ↗" data-en="Privacy ↗">Privacidad ↗</a>
+            </div>
+          </article>
+
+          <!-- 4. Ábaco -->
+          <article class="app-card status-active" data-group="active">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M4 15h16" stroke="#F3F6F9"/><circle cx="9" cy="9" r="1.6" fill="#10B981" stroke="none"/><circle cx="15" cy="15" r="1.6" fill="#10B981" stroke="none"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Ábaco</h3>
+                  <div class="app-role" data-es="Calculadora exacta privada" data-en="Exact private calculator">Calculadora exacta privada</div>
+                </div>
+              </div>
+              <span class="badge badge-emerald" data-es="MVP v0.1.0" data-en="MVP v0.1.0">MVP v0.1.0</span>
+            </div>
+            <p class="app-desc" data-es="Motor decimal BigDecimal DECIMAL128 sin errores de punto flotante, modo científico (DEG/RAD), háptica precisa e historial cifrado opcional." data-en="Exact BigDecimal DECIMAL128 engine with zero floating-point drift, scientific mode (DEG/RAD), crisp haptics, and optional encrypted history.">
+              Motor decimal BigDecimal DECIMAL128 sin errores de punto flotante, modo científico (DEG/RAD), háptica precisa e historial cifrado opcional.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.calculadora</strong></span>
+              <span data-es="RED: 0 permiso INTERNET · Nivel 1" data-en="NET: 0 INTERNET perm · Tier 1">RED: 0 permiso INTERNET · Nivel 1</span>
+            </div>
+            <div class="app-links">
+              <a href="https://github.com/RacostaM4/Abaco" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://racostam4.github.io/Abaco/privacy.html" target="_blank" rel="noopener noreferrer" data-es="Privacidad ↗" data-en="Privacy ↗">Privacidad ↗</a>
+            </div>
+          </article>
+
+          <!-- 5. Iris -->
+          <article class="app-card status-next-offline" data-group="next-offline">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E5A93B" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5" stroke="#F3F6F9"/><circle cx="12" cy="12" r="1.2" fill="#E5A93B" stroke="none"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Iris</h3>
+                  <div class="app-role" data-es="Galería y bóveda sin EXIF" data-en="EXIF-free photo vault">Galería y bóveda sin EXIF</div>
+                </div>
+              </div>
+              <span class="badge badge-amber" data-es="PRÓXIMA" data-en="UPCOMING">PRÓXIMA</span>
+            </div>
+            <p class="app-desc" data-es="Bóveda cifrada para fotos y videos personales con limpieza automática de coordenadas GPS y metadatos EXIF al importar o compartir." data-en="Encrypted vault for personal photos and videos featuring automatic GPS and EXIF metadata stripping on import or share.">
+              Bóveda cifrada para fotos y videos personales con limpieza automática de coordenadas GPS y metadatos EXIF al importar o compartir.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.galeria</strong></span>
+              <span data-es="RED: 0 permiso INTERNET · Nivel 1–2" data-en="NET: 0 INTERNET perm · Tier 1–2">RED: 0 permiso INTERNET · Nivel 1–2</span>
+            </div>
+          </article>
+
+          <!-- 6. Nido -->
+          <article class="app-card status-next-offline" data-group="next-offline">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E5A93B" stroke-width="1.8" stroke-linejoin="round"><path d="M4 9c0 6 3.6 10 8 10s8-4 8-10"/><path d="M6 12h12M8 15h8" stroke="#F3F6F9"/><path d="M8 7l4-3 4 3"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Nido</h3>
+                  <div class="app-role" data-es="Documentos e IDs cifrados" data-en="Encrypted docs &amp; IDs">Documentos e IDs cifrados</div>
+                </div>
+              </div>
+              <span class="badge badge-amber" data-es="PRÓXIMA" data-en="UPCOMING">PRÓXIMA</span>
+            </div>
+            <p class="app-desc" data-es="El resguardo del búho: escáner local offline y bóveda cifrada para identificaciones, actas, pólizas y PDFs sensibles con índice cifrado." data-en="The owl's safe keep: offline document scanner and encrypted vault for IDs, legal records, policies, and sensitive PDFs with encrypted search.">
+              El resguardo del búho: escáner local offline y bóveda cifrada para identificaciones, actas, pólizas y PDFs sensibles con índice cifrado.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.documentos</strong></span>
+              <span data-es="RED: 0 permiso INTERNET · Nivel 2" data-en="NET: 0 INTERNET perm · Tier 2">RED: 0 permiso INTERNET · Nivel 2</span>
+            </div>
+          </article>
+
+          <!-- 7. Eco -->
+          <article class="app-card status-network" data-group="network">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"><path d="M7 15a5 5 0 0 1 0-6"/><path d="M10 17a8 8 0 0 1 0-10" stroke="#F3F6F9"/><circle cx="15.5" cy="12" r="2.5"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Eco</h3>
+                  <div class="app-role" data-es="Llamadas y anti-spam" data-en="Calls &amp; anti-spam">Llamadas y anti-spam</div>
+                </div>
+              </div>
+              <span class="badge badge-cyan" data-es="FASE 3" data-en="PHASE 3">FASE 3</span>
+            </div>
+            <p class="app-desc" data-es="Identificador local anti-spam con listas offline actualizables y futura evolución a llamadas VoIP cifradas de extremo a extremo (E2EE)." data-en="On-device anti-spam call screening using updatable offline lists, evolving toward end-to-end encrypted (E2EE) VoIP calling.">
+              Identificador local anti-spam con listas offline actualizables y futura evolución a llamadas VoIP cifradas de extremo a extremo (E2EE).
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.llamadas</strong></span>
+              <span data-es="RED: Controlada / Futura VoIP · Nivel 2–3" data-en="NET: Controlled / Future VoIP · Tier 2–3">RED: Controlada / Futura VoIP · Nivel 2–3</span>
+            </div>
+          </article>
+
+          <!-- 8. Susurro -->
+          <article class="app-card status-network" data-group="network">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linejoin="round"><path d="M4 6h12v8H8l-4 3V6z"/><path d="M12 14v3h5l3 2v-8h-4" stroke="#F3F6F9"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Susurro</h3>
+                  <div class="app-role" data-es="Mensajería E2EE" data-en="E2EE messaging">Mensajería E2EE</div>
+                </div>
+              </div>
+              <span class="badge badge-cyan" data-es="FASE 3" data-en="PHASE 3">FASE 3</span>
+            </div>
+            <p class="app-desc" data-es="Mensajería privada basada en protocolos auditables (Signal / MLS o Matrix), verificación de llaves por QR y mínima retención de metadatos." data-en="Private messaging built on auditable protocols (Signal / MLS or Matrix), QR key verification, and minimal metadata retention.">
+              Mensajería privada basada en protocolos auditables (Signal / MLS o Matrix), verificación de llaves por QR y mínima retención de metadatos.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.mensajeria</strong></span>
+              <span data-es="RED: E2EE Zero-Knowledge · Nivel 3" data-en="NET: E2EE Zero-Knowledge · Tier 3">RED: E2EE Zero-Knowledge · Nivel 3</span>
+            </div>
+          </article>
+
+          <!-- 9. Vuelo -->
+          <article class="app-card status-network" data-group="network">
+            <div class="app-top">
+              <div class="app-id-row">
+                <span class="app-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linejoin="round"><path d="M12 4L3 10l9 2 9-2-9-6z"/><path d="M6 12l6 8 6-8" stroke="#F3F6F9"/></svg>
+                </span>
+                <div>
+                  <h3 class="app-name">Vuelo</h3>
+                  <div class="app-role" data-es="VPN WireGuard no-logs" data-en="No-logs WireGuard VPN">VPN WireGuard no-logs</div>
+                </div>
+              </div>
+              <span class="badge badge-cyan" data-es="FASE 3" data-en="PHASE 3">FASE 3</span>
+            </div>
+            <p class="app-desc" data-es="Cliente nativo WireGuard con kill switch de sistema, DNS cifrado integrado y estricta política sin registros respaldada por auditoría independiente." data-en="Native WireGuard client with system kill switch, integrated encrypted DNS, and a strict no-logs policy backed by independent audit.">
+              Cliente nativo WireGuard con kill switch de sistema, DNS cifrado integrado y estricta política sin registros respaldada por auditoría independiente.
+            </p>
+            <div class="app-specs">
+              <span>PKG: <strong>com.noctuasilens.vpn</strong></span>
+              <span data-es="RED: Túnel WireGuard · Nivel 3" data-en="NET: WireGuard tunnel · Tier 3">RED: Túnel WireGuard · Nivel 3</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- [03] MISSION, VISION & GOALS -->
+    <section id="mision" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">03 //</div>
+          <div>
+            <h2 class="section-title" data-es="Misión, visión y metas en camino" data-en="Mission, vision, and strategic goals">Misión, visión y metas en camino</h2>
+            <p class="section-desc" data-es="Principios que guían cada línea de código, desde la primera utilidad local hasta nuestra expansión multiplataforma." data-en="The principles guiding every line of code, from our first offline utility through multi-platform expansion.">
+              Principios que guían cada línea de código, desde la primera utilidad local hasta nuestra expansión multiplataforma.
+            </p>
+          </div>
+        </div>
+
+        <div class="mv-grid">
+          <article class="dossier-frame mv-card">
+            <span class="card-label" data-es="MISIÓN" data-en="MISSION">MISIÓN</span>
+            <h3 data-es="Hacer la privacidad real accesible y comprobable" data-en="Make real privacy accessible and verifiable">Hacer la privacidad real accesible y comprobable</h3>
+            <p data-es="Desarrollar herramientas móviles honestas, rápidas y auditables que devuelvan a cada persona el control total sobre su dispositivo, sus archivos y sus comunicaciones, combinando defensa técnica local con educación práctica en ciberseguridad —sin monetizar jamás los datos del usuario." data-en="Build honest, fast, auditable mobile tools that return full control of devices, files, and communications to every person—combining on-device technical defense with practical cybersecurity education, never monetizing user data.">
+              Desarrollar herramientas móviles honestas, rápidas y auditables que devuelvan a cada persona el control total sobre su dispositivo, sus archivos y sus comunicaciones, combinando defensa técnica local con educación práctica en ciberseguridad —sin monetizar jamás los datos del usuario.
+            </p>
+          </article>
+
+          <article class="dossier-frame mv-card">
+            <span class="card-label" data-es="VISIÓN" data-en="VISION">VISIÓN</span>
+            <h3 data-es="Un referente independiente de seguridad móvil en español e inglés" data-en="An independent mobile security benchmark across Spanish &amp; English">Un referente independiente de seguridad móvil en español e inglés</h3>
+            <p data-es="Consolidar a Noctua Security como un ecosistema completo e interoperable en Android e iOS reconocido por su sobriedad de diseño, rigor criptográfico y transparencia radical: donde la confianza no se pide, se demuestra en el manifiesto, en las auditorías y en el código abierto." data-en="Establish Noctua Security as a complete, interoperable Android and iOS ecosystem recognized for restrained design, cryptographic rigor, and radical transparency—where trust is never demanded, only proven in manifests, audits, and open source.">
+              Consolidar a Noctua Security como un ecosistema completo e interoperable en Android e iOS reconocido por su sobriedad de diseño, rigor criptográfico y transparencia radical: donde la confianza no se pide, se demuestra en el manifiesto, en las auditorías y en el código abierto.
+            </p>
+          </article>
+        </div>
+
+        <div class="goals-grid">
+          <div class="goal-cell">
+            <span class="goal-num">META 01</span>
+            <h4 data-es="Google Play y F-Droid" data-en="Google Play &amp; F-Droid">Google Play y F-Droid</h4>
+            <p data-es="Completar las pruebas abiertas y publicación verificable de Centinela, Pluma, Vigilia y Ábaco con compilaciones reproducibles." data-en="Complete open testing and reproducible publishing of Centinela, Pluma, Vigilia, and Ábaco on Play Store and F-Droid.">
+              Completar las pruebas abiertas y publicación verificable de Centinela, Pluma, Vigilia y Ábaco con compilaciones reproducibles.
+            </p>
+          </div>
+          <div class="goal-cell">
+            <span class="goal-num">META 02</span>
+            <h4 data-es="Cerrar la suite 100% offline" data-en="Complete the offline suite">Cerrar la suite 100% offline</h4>
+            <p data-es="Construir Iris (galería sin EXIF) y Nido (bóveda de documentos e IDs) manteniendo cero permiso INTERNET." data-en="Ship Iris (EXIF-free gallery) and Nido (document &amp; ID vault) while keeping zero INTERNET permission.">
+              Construir Iris (galería sin EXIF) y Nido (bóveda de documentos e IDs) manteniendo cero permiso INTERNET.
+            </p>
+          </div>
+          <div class="goal-cell">
+            <span class="goal-num">META 03</span>
+            <h4 data-es="Red E2EE y auditoría externa" data-en="E2EE network &amp; external audit">Red E2EE y auditoría externa</h4>
+            <p data-es="Diseñar Eco, Susurro y Vuelo con protocolos abiertos auditados externamente y arquitectura sin registros (no-logs)." data-en="Architect Eco, Susurro, and Vuelo on open protocols with independent security audits and strict no-logs design.">
+              Diseñar Eco, Susurro y Vuelo con protocolos abiertos auditados externamente y arquitectura sin registros (no-logs).
+            </p>
+          </div>
+          <div class="goal-cell">
+            <span class="goal-num">META 04</span>
+            <h4 data-es="Expansión a iOS" data-en="Expansion to iOS">Expansión a iOS</h4>
+            <p data-es="Portar el núcleo de seguridad y las apps principales a iOS (Swift / CryptoKit / Secure Enclave) con paridad criptográfica." data-en="Port the security core and flagship apps to iOS (Swift / CryptoKit / Secure Enclave) with cryptographic parity.">
+              Portar el núcleo de seguridad y las apps principales a iOS (Swift / CryptoKit / Secure Enclave) con paridad criptográfica.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [04] GRAPHICAL ROADMAP & SECURITY DIFFICULTY MATRIX -->
+    <section id="roadmap" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">04 //</div>
+          <div>
+            <h2 class="section-title" data-es="Roadmap gráfico por nivel de seguridad y dificultad" data-en="Visual roadmap by security tier &amp; difficulty">Roadmap gráfico por nivel de seguridad y dificultad</h2>
+            <p class="section-desc" data-es="Cada etapa escala en complejidad criptográfica y superficie de riesgo. Cuanto más sensible es la comunicación o la integración con el sistema operativo, más exigente es el nivel de validación requerido." data-en="Each stage scales in cryptographic complexity and risk surface. The more sensitive the network exposure or OS integration, the stricter the required verification.">
+              Cada etapa escala en complejidad criptográfica y superficie de riesgo. Cuanto más sensible es la comunicación o la integración con el sistema operativo, más exigente es el nivel de validación requerido.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4-Stage Visual Rail -->
+        <div class="stage-rail">
+          <div class="stage-box">
+            <div class="stage-head">
+              <span style="color: var(--emerald-bright);" data-es="ETAPA I" data-en="STAGE I">ETAPA I</span>
+              <span data-es="ACTIVA" data-en="ACTIVE">ACTIVA</span>
+            </div>
+            <h3 data-es="Cimiento y Centinela" data-en="Core &amp; Centinela">Cimiento y Centinela</h3>
+            <p data-es="noctua-core operativo, Centinela en beta y primeras utilidades locales." data-en="noctua-core live, Centinela in beta, and first local utilities.">noctua-core operativo, Centinela en beta y primeras utilidades locales.</p>
+            <div class="stage-bar"><span class="stage-fill emerald" style="width: 100%;"></span></div>
+            <div class="stage-meta" data-es="100% · Base verificada" data-en="100% · Verified baseline">100% · Base verificada</div>
+          </div>
+
+          <div class="stage-box">
+            <div class="stage-head">
+              <span style="color: var(--emerald-bright);" data-es="ETAPA II" data-en="STAGE II">ETAPA II</span>
+              <span data-es="EN CURSO" data-en="IN PROGRESS">EN CURSO</span>
+            </div>
+            <h3 data-es="Suite 100% Offline" data-en="100% Offline Suite">Suite 100% Offline</h3>
+            <p data-es="Pluma, Vigilia y Ábaco compiladas; siguen Iris y Nido." data-en="Pluma, Vigilia, and Ábaco built; Iris and Nido next.">Pluma, Vigilia y Ábaco compiladas; siguen Iris y Nido.</p>
+            <div class="stage-bar"><span class="stage-fill amber" style="width: 60%;"></span></div>
+            <div class="stage-meta" data-es="3 / 5 apps offline listas" data-en="3 / 5 offline apps ready">3 / 5 apps offline listas</div>
+          </div>
+
+          <div class="stage-box">
+            <div class="stage-head">
+              <span style="color: var(--cyan);" data-es="ETAPA III" data-en="STAGE III">ETAPA III</span>
+              <span data-es="DISEÑO" data-en="DESIGN">DISEÑO</span>
+            </div>
+            <h3 data-es="Red Cifrada y E2EE" data-en="Encrypted Net &amp; E2EE">Red Cifrada y E2EE</h3>
+            <p data-es="Eco, Susurro y Vuelo con servidores no-logs y auditoría externa." data-en="Eco, Susurro, and Vuelo with no-logs servers and external audit.">Eco, Susurro y Vuelo con servidores no-logs y auditoría externa.</p>
+            <div class="stage-bar"><span class="stage-fill cyan" style="width: 12%;"></span></div>
+            <div class="stage-meta" data-es="Arquitectura y modelado" data-en="Architecture &amp; threat modeling">Arquitectura y modelado</div>
+          </div>
+
+          <div class="stage-box">
+            <div class="stage-head">
+              <span style="color: var(--ink-3);" data-es="ETAPA IV" data-en="STAGE IV">ETAPA IV</span>
+              <span data-es="FUTURO" data-en="FUTURE">FUTURO</span>
+            </div>
+            <h3 data-es="Paridad iOS" data-en="iOS Parity">Paridad iOS</h3>
+            <p data-es="Lanzamiento nativo en iPhone con CryptoKit y Secure Enclave." data-en="Native iPhone suite using CryptoKit and Secure Enclave.">Lanzamiento nativo en iPhone con CryptoKit y Secure Enclave.</p>
+            <div class="stage-bar"><span class="stage-fill cyan" style="width: 6%;"></span></div>
+            <div class="stage-meta" data-es="Planificado post-Etapa II" data-en="Planned post-Stage II">Planificado post-Etapa II</div>
+          </div>
+        </div>
+
+        <!-- 3-Tier Security & Difficulty Matrix -->
+        <div class="matrix-wrap">
+          <div class="matrix-head">
+            <h3 data-es="Matriz de Niveles de Seguridad y Dificultad Técnica" data-en="Security Tier &amp; Engineering Difficulty Matrix">Matriz de Niveles de Seguridad y Dificultad Técnica</h3>
+            <div class="matrix-legend">
+              <span class="legend-item"><span class="legend-sq" style="background: var(--emerald);"></span><span data-es="Compilada / Beta" data-en="Built / Beta">Compilada / Beta</span></span>
+              <span class="legend-item"><span class="legend-sq" style="background: var(--amber);"></span><span data-es="Próxima Offline" data-en="Upcoming Offline">Próxima Offline</span></span>
+              <span class="legend-item"><span class="legend-sq" style="background: var(--cyan);"></span><span data-es="Red / Auditoría externa" data-en="Network / External audit">Red / Auditoría externa</span></span>
+            </div>
+          </div>
+
+          <!-- Tier 1 -->
+          <div class="tier-row">
+            <div class="tier-info t1">
+              <span class="tier-code t1" data-es="NIVEL 1 · AISLAMIENTO TOTAL" data-en="TIER 1 · TOTAL ISOLATION">NIVEL 1 · AISLAMIENTO TOTAL</span>
+              <div class="tier-title" data-es="100% On-Device (0 Red)" data-en="100% On-Device (0 Network)">100% On-Device (0 Red)</div>
+              <p class="tier-desc" data-es="Cero exposición a servidores o ataques remotos. Cifrado local AES-256-GCM + Android Keystore." data-en="Zero server exposure or remote attack surface. Local AES-256-GCM + Android Keystore.">
+                Cero exposición a servidores o ataques remotos. Cifrado local AES-256-GCM + Android Keystore.
+              </p>
+              <div class="diff-meter" aria-label="Dificultad 2 de 5">
+                <span class="diff-block on-t1"></span>
+                <span class="diff-block on-t1"></span>
+                <span class="diff-block"></span>
+                <span class="diff-block"></span>
+                <span class="diff-block"></span>
+                <span class="diff-label" data-es="Dif. 2/5" data-en="Diff. 2/5">Dif. 2/5</span>
+              </div>
+            </div>
+            <div class="tier-apps">
+              <div class="tier-app-chip ready">
+                <div class="chip-top"><span class="chip-name">Centinela</span><span class="chip-status ok">v0.3.2-beta</span></div>
+                <span class="chip-detail" data-es="Auditoría local · 13 videos" data-en="Local audit · 13 videos">Auditoría local · 13 videos</span>
+              </div>
+              <div class="tier-app-chip ready">
+                <div class="chip-top"><span class="chip-name">Pluma</span><span class="chip-status ok">v0.1.1-alpha</span></div>
+                <span class="chip-detail" data-es="Notas AES-256 · Anti-miradas" data-en="AES-256 notes · Anti-peep">Notas AES-256 · Anti-miradas</span>
+              </div>
+              <div class="tier-app-chip ready">
+                <div class="chip-top"><span class="chip-name">Vigilia</span><span class="chip-status ok">v0.1.0</span></div>
+                <span class="chip-detail" data-es="Agenda offline · .noctuacal" data-en="Offline agenda · .noctuacal">Agenda offline · .noctuacal</span>
+              </div>
+              <div class="tier-app-chip ready">
+                <div class="chip-top"><span class="chip-name">Ábaco</span><span class="chip-status ok">v0.1.0</span></div>
+                <span class="chip-detail" data-es="DECIMAL128 · Historial cifrado" data-en="DECIMAL128 · Encrypted log">DECIMAL128 · Historial cifrado</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tier 2 -->
+          <div class="tier-row">
+            <div class="tier-info t2">
+              <span class="tier-code t2" data-es="NIVEL 2 · BÓVEDA CRÍTICA" data-en="TIER 2 · CRITICAL VAULT">NIVEL 2 · BÓVEDA CRÍTICA</span>
+              <div class="tier-title" data-es="Archivos Pesados y OS" data-en="Heavy Assets &amp; OS Hooks">Archivos Pesados y OS</div>
+              <p class="tier-desc" data-es="Manejo de fotos/videos, OCR local para IDs, limpieza EXIF estricta y permisos de cámara/telefonía." data-en="Large media streaming, offline OCR for IDs, strict EXIF stripping, and sensitive OS/camera permissions.">
+                Manejo de fotos/videos, OCR local para IDs, limpieza EXIF estricta y permisos de cámara/telefonía.
+              </p>
+              <div class="diff-meter" aria-label="Dificultad 3 de 5">
+                <span class="diff-block on-t2"></span>
+                <span class="diff-block on-t2"></span>
+                <span class="diff-block on-t2"></span>
+                <span class="diff-block"></span>
+                <span class="diff-block"></span>
+                <span class="diff-label" data-es="Dif. 3/5" data-en="Diff. 3/5">Dif. 3/5</span>
+              </div>
+            </div>
+            <div class="tier-apps">
+              <div class="tier-app-chip pending">
+                <div class="chip-top"><span class="chip-name">Iris</span><span class="chip-status" data-es="PRÓXIMA" data-en="UPCOMING">PRÓXIMA</span></div>
+                <span class="chip-detail" data-es="Bóveda multimedia sin EXIF" data-en="EXIF-free media vault">Bóveda multimedia sin EXIF</span>
+              </div>
+              <div class="tier-app-chip pending">
+                <div class="chip-top"><span class="chip-name">Nido</span><span class="chip-status" data-es="PRÓXIMA" data-en="UPCOMING">PRÓXIMA</span></div>
+                <span class="chip-detail" data-es="IDs, PDFs e índice cifrado" data-en="IDs, PDFs &amp; encrypted index">IDs, PDFs e índice cifrado</span>
+              </div>
+              <div class="tier-app-chip pending">
+                <div class="chip-top"><span class="chip-name">Eco (v1)</span><span class="chip-status" data-es="FASE 3" data-en="PHASE 3">FASE 3</span></div>
+                <span class="chip-detail" data-es="Filtro anti-spam offline" data-en="Offline anti-spam screener">Filtro anti-spam offline</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="tier-row">
+            <div class="tier-info t3">
+              <span class="tier-code t3" data-es="NIVEL 3 · TRÁNSITO ZERO-KNOWLEDGE" data-en="TIER 3 · ZERO-KNOWLEDGE TRANSIT">NIVEL 3 · TRÁNSITO ZERO-KNOWLEDGE</span>
+              <div class="tier-title" data-es="Red Cifrada e Infraestructura" data-en="Encrypted Network &amp; Infra">Red Cifrada e Infraestructura</div>
+              <p class="tier-desc" data-es="Exige permiso INTERNET, servidores dedicados no-logs, protección de metadatos y auditoría criptográfica independiente." data-en="Requires INTERNET permission, dedicated no-logs servers, metadata protection, and independent cryptographic audits.">
+                Exige permiso INTERNET, servidores dedicados no-logs, protección de metadatos y auditoría criptográfica independiente.
+              </p>
+              <div class="diff-meter" aria-label="Dificultad 5 de 5">
+                <span class="diff-block on-t3"></span>
+                <span class="diff-block on-t3"></span>
+                <span class="diff-block on-t3"></span>
+                <span class="diff-block on-t3"></span>
+                <span class="diff-block on-t3"></span>
+                <span class="diff-label" data-es="Dif. 5/5" data-en="Diff. 5/5">Dif. 5/5</span>
+              </div>
+            </div>
+            <div class="tier-apps">
+              <div class="tier-app-chip network">
+                <div class="chip-top"><span class="chip-name">Eco (VoIP)</span><span class="chip-status" data-es="FASE 3" data-en="PHASE 3">FASE 3</span></div>
+                <span class="chip-detail" data-es="Llamadas cifradas E2EE" data-en="E2EE voice calling">Llamadas cifradas E2EE</span>
+              </div>
+              <div class="tier-app-chip network">
+                <div class="chip-top"><span class="chip-name">Susurro</span><span class="chip-status" data-es="FASE 3" data-en="PHASE 3">FASE 3</span></div>
+                <span class="chip-detail" data-es="Protocolo Signal / MLS / Matrix" data-en="Signal / MLS / Matrix protocol">Protocolo Signal / MLS / Matrix</span>
+              </div>
+              <div class="tier-app-chip network">
+                <div class="chip-top"><span class="chip-name">Vuelo</span><span class="chip-status" data-es="FASE 3" data-en="PHASE 3">FASE 3</span></div>
+                <span class="chip-detail" data-es="WireGuard + auditoría no-logs" data-en="WireGuard + no-logs audit">WireGuard + auditoría no-logs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [05] OFFICIAL CONTACT & LEGAL -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-index">05 //</div>
+          <div>
+            <h2 class="section-title" data-es="Canales oficiales y transparencia" data-en="Official channels &amp; transparency">Canales oficiales y transparencia</h2>
+            <p class="section-desc" data-es="Toda la comunicación oficial y reportes técnicos se atienden exclusivamente mediante nuestros dominios verificados." data-en="All official support and security disclosures are handled exclusively through our verified domain channels.">
+              Toda la comunicación oficial y reportes técnicos se atienden exclusivamente mediante nuestros dominios verificados.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card">
+            <span class="card-label" data-es="SOPORTE TÉCNICO" data-en="TECHNICAL SUPPORT">SOPORTE TÉCNICO</span>
+            <a class="contact-addr" href="mailto:soporte@noctuasecurity.org">soporte@noctuasecurity.org</a>
+            <p data-es="Dudas de uso, compatibilidad en Android y comentarios sobre cualquier app del ecosistema." data-en="Usage questions, Android compatibility, and feedback across any ecosystem app.">
+              Dudas de uso, compatibilidad en Android y comentarios sobre cualquier app del ecosistema.
+            </p>
+          </article>
+
+          <article class="contact-card">
+            <span class="card-label" data-es="PRIVACIDAD Y ARCO" data-en="PRIVACY &amp; ARCO">PRIVACIDAD Y ARCO</span>
+            <a class="contact-addr" href="mailto:privacidad@noctuasecurity.org">privacidad@noctuasecurity.org</a>
+            <p data-es="Consultas legales, reportes de seguridad y ejercicio de Derechos ARCO (LFPDPPP)." data-en="Legal inquiries, security disclosures, and ARCO privacy rights (Mexico LFPDPPP).">
+              Consultas legales, reportes de seguridad y ejercicio de Derechos ARCO (LFPDPPP).
+            </p>
+          </article>
+
+          <article class="contact-card">
+            <span class="card-label" data-es="CÓDIGO ABIERTO" data-en="OPEN SOURCE">CÓDIGO ABIERTO</span>
+            <a class="contact-addr" href="https://github.com/RacostaM4" target="_blank" rel="noopener noreferrer">github.com/RacostaM4 ↗</a>
+            <p data-es="Repositorios públicos, manifiestos verificables y seguimiento de issues técnicos." data-en="Public repositories, verifiable manifests, and technical issue tracking.">
+              Repositorios públicos, manifiestos verificables y seguimiento de issues técnicos.
+            </p>
+          </article>
+        </div>
+
+        <div class="legal-note">
+          <span data-es="Consulta el Aviso de Privacidad Integral de este sitio y los datos del responsable para Derechos ARCO conforme a la LFPDPPP (México)." data-en="Read the full Privacy Notice for this website and controller details for ARCO rights under Mexico's LFPDPPP.">
+            Consulta el Aviso de Privacidad Integral de este sitio y los datos del responsable para Derechos ARCO conforme a la LFPDPPP (México).
+          </span>
+          <a class="btn" href="privacy.html" data-es="AVISO DE PRIVACIDAD (ARCO) →" data-en="PRIVACY NOTICE (ARCO) →">AVISO DE PRIVACIDAD (ARCO) →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div data-es="© 2026 Noctua Security · Privacidad verificable · 0 rastreadores" data-en="© 2026 Noctua Security · Verifiable privacy · 0 trackers">© 2026 Noctua Security · Privacidad verificable · 0 rastreadores</div>
+      <div class="footer-links">
+        <a href="privacy.html" data-es="Privacidad (LFPDPPP)" data-en="Privacy (LFPDPPP)">Privacidad (LFPDPPP)</a>
+        <a href="mailto:soporte@noctuasecurity.org" data-es="Soporte" data-en="Support">Soporte</a>
+        <a href="https://github.com/RacostaM4" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
