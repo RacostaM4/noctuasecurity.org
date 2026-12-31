@@ -3,3 +3,22 @@ Thumbs.db
 *.log
 *.tmp
 node_modules/
+
+# Noctua Security — secretos, binarios y artefactos internos
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.properties
+local.properties
+play-service-account.json
+*.apk
+*.aab
+.env
+.env.*
+.kotlin/
+GEMINI.md
+AGENTS.md
+.agent*/
+_agent*/
+CHANGELOG_PROXIMA_*.md

@@ -784,6 +784,13 @@ a:hover {
 .stage-fill.emerald { background: var(--emerald); }
 .stage-fill.amber { background: var(--amber); }
 .stage-fill.cyan { background: var(--cyan); }
+.stage-fill.w-100 { width: 100%; }
+.stage-fill.w-90 { width: 90%; }
+.stage-fill.w-12 { width: 12%; }
+.stage-fill.w-6 { width: 6%; }
+.stage-label-emerald { color: var(--emerald-bright); }
+.stage-label-cyan { color: var(--cyan); }
+.stage-label-muted { color: var(--ink-3); }
 .stage-meta {
   margin-top: 8px;
   font-family: var(--font-mono);
@@ -826,6 +833,9 @@ a:hover {
   height: 9px;
   display: inline-block;
 }
+.legend-sq.emerald { background: var(--emerald); }
+.legend-sq.amber { background: var(--amber); }
+.legend-sq.cyan { background: var(--cyan); }
 
 .tier-row {
   display: grid;
@@ -1000,6 +1010,12 @@ a:hover {
   max-width: 820px;
   margin: 0 auto;
   padding: 56px 24px 80px;
+}
+.privacy-title {
+  margin-bottom: 10px;
+}
+.privacy-desc {
+  margin-bottom: 28px;
 }
 .privacy-article {
   background: var(--panel);
